@@ -15,5 +15,7 @@
 homepage: "https://udrzitelny-nakup.cz"
 documentation: "https://github.com/UdrzitelnyNakup/gtm"
 versions:
+  - sha: f0d8d2cf3e9d5db576219e661458f7eed170f258
+    changeNotes: Add documentation
   - sha: 073b59a727629dd557151b027169aaa96017e829
     changeNotes: Initial Version
